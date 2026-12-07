@@ -75,6 +75,6 @@ class prog {
 
 
 ## RESULT:
-Thus, the Java program to implement a Class and Object using a Person class was successfully executed and verified.
+
 Thus, the Java program to implement a Class and Object using a Person class was successfully executed and verified.
 
